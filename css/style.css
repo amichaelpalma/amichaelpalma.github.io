@@ -36,7 +36,7 @@ a {
   /* Add a white text color to all elements inside the .bgimg container */
   color: whitesmoke;
   /* Add a font */
-  font-family: "Courier New", Courier, monospace;
+  /* font-family: "Courier New", Courier, monospace; */
   /* Set the font-size to 25 pixels */
   font-size: 25px;
 }
