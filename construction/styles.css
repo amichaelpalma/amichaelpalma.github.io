@@ -3,11 +3,13 @@
 
 
 * {
-  background: #FFEEB3;
+  background-color: #FAF7F2;
+  /* background: #FFEEB3; */
 }
 
 .highlight {
   color: #F47321;
+  font-weight: 300;
 }
 
 .header {
@@ -16,7 +18,7 @@
 
 u, .gradient-underline {
   text-decoration: none !important;
-  background-image: linear-gradient(90deg, #8EA8C3, #F47321);
+  background-image: linear-gradient(90deg, #FFEEB3, #B4D7CD);
   background-size: 100% 3px;
   background-repeat: no-repeat;
   background-position: left bottom;
@@ -25,4 +27,17 @@ u, .gradient-underline {
 
 a {
   text-decoration: none;
+}
+
+.first3 {
+  color: #8EA8C3;
+  /* text-shadow: 1px 1px 0px #F47321; */
+}
+
+hr {
+  margin: 0.2rem 0rem;
+}
+
+.objective {
+  margin-top: 1rem;
 }
