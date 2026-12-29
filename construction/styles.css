@@ -1,53 +1,28 @@
-.wrapper {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  grid-auto-rows: minmax(100px, auto);
-  grid-template-areas: 
-    "hd hd hd hd"
-    "sd main main main"
-    "ft ft ft ft"
-  ;
-  font-family: 'Courier New', Courier, monospace;
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css");
+
+
+
+* {
+  background: #FFEEB3;
+}
+
+.highlight {
+  color: #F47321;
 }
 
 .header {
-  grid-area: hd;
-  text-align: center;
-  background-color: rgb(223, 148, 82);
-  color: white;
+  padding-top: 3rem;
 }
 
-.sidebar {
-  grid-area: sd;
-  margin-top: 1em;
-  min-height: 720px;
-  margin-bottom: 1em;
-  /* background-color: rgb(223, 148, 82); */
+u, .gradient-underline {
+  text-decoration: none !important;
+  background-image: linear-gradient(90deg, #8EA8C3, #F47321);
+  background-size: 100% 3px;
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  padding-bottom: 2px; /* Adjusts gap between text and line */
 }
 
-.footer {
-  grid-area: ft;
-  text-align: center;
-  font-size: small;
-  max-height: 4em;
-  /* background-color: rgb(223, 148, 82); */
-  /* color: white; */
-}
-
-.content {
-  grid-area: main;
-}
-
-.profile-picture {
-  /* background-image: url(/assets/plantingampalma.jpg), url(/Users/mimypp/Documents/practiceCodes/amichaelpalma.github.io/assets/plantingampalma.jpg); */
-  object-fit: cover;
-  width: 80%;
-  height: auto;
-  border-radius: 8px;
-  display: block;
-  margin: 0 auto;
-}
-
-.name {
-  text-align: center;
+a {
+  text-decoration: none;
 }
