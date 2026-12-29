@@ -1,5 +1,8 @@
 @import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css");
 
+.container {
+  width: 60%;
+}
 
 
 * {
@@ -9,7 +12,7 @@
 
 .highlight {
   color: #F47321;
-  font-weight: 300;
+  font-weight: 385;
 }
 
 .header {
@@ -40,4 +43,16 @@ hr {
 
 .objective {
   margin-top: 1rem;
+}
+
+.first3b {
+  color: #F47321;
+}
+
+.company {
+  font-weight: 300;
+}
+
+li {
+  font-weight: 285;
 }
