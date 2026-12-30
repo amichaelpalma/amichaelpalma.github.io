@@ -1,5 +1,16 @@
 @import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css");
 
+/* 
+Colors
+
+#FFEEB3 - main
+#B4D7CD - second
+#8EA8C3 - third
+#F47321 - highlight
+
+Pallet - https://colorhunt.co/palette/ffeeb3b4d7cd8ea8c3f47321
+*/
+
 .container {
   width: 75%;
 }
